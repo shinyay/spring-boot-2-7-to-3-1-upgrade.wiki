@@ -1,0 +1,6 @@
+* [Lab: Compile the Application](https://github.com/shinyay/spring-boot-2-7-to-3-1-upgrade/wiki/Lab:-Compile-the-Application)
+  * [1: Overview](https://github.com/shinyay/spring-boot-2-7-to-3-1-upgrade/wiki/1:-Overview)
+  * [2: Assess current state](https://github.com/shinyay/spring-boot-2-7-to-3-1-upgrade/wiki/2:-Assess-current-state)
+  * [3: Fix the skipped test](https://github.com/shinyay/spring-boot-2-7-to-3-1-upgrade/wiki/3:-Fix-the-skipped-test)
+  * [4: Baseline of Known Good State](https://github.com/shinyay/spring-boot-2-7-to-3-1-upgrade/wiki/4:-Baseline-of-Known-Good-State)
+  * [5: Summary](https://github.com/shinyay/spring-boot-2-7-to-3-1-upgrade/wiki/5:-Summary)
